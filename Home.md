@@ -5,6 +5,7 @@
 * [👀 Analyse](https://github.com/DaanKorver/chippr-beyco-newspage/wiki/👀-Analyse)
 * [🎨 Ontwerp](https://github.com/DaanKorver/chippr-beyco-newspage/wiki/🎨-Ontwerp)
 * [🔨 Bouwen](https://github.com/DaanKorver/chippr-beyco-newspage/wiki/🔨-Bouwen)
+* [🔌 Intergratie](https://github.com/DaanKorver/chippr-beyco-newspage/wiki/🔌-Intergratie)
 
 🎯 Navigeer door de repository
 * 💻 [Code](https://github.com/DaanKorver/chippr-beyco-newspage)
